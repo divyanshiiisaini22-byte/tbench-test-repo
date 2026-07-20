@@ -1,0 +1,94 @@
+{
+    "id": "500e9f6d-123c-422d-a43d-488aabc87cc7",
+    "task_name": "log-report",
+    "trial_name": "log-report__GWHAy3z",
+    "trial_uri": "file:///mnt/c/Users/sagar/Desktop/divu_handshake/jobs/2026-07-20__05-27-58/log-report__GWHAy3z",
+    "task_id": {
+        "path": "first-broken/log-report"
+    },
+    "source": null,
+    "task_checksum": "7620be62b16a56d45fb664d097bdeaa6bd1d4319c151ff9c81083d6525a40095",
+    "config": {
+        "task": {
+            "path": "first-broken/log-report",
+            "git_url": null,
+            "git_commit_id": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "log-report__GWHAy3z",
+        "trials_dir": "jobs/2026-07-20__05-27-58",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "nop",
+            "import_path": null,
+            "model_name": null,
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {},
+            "env": {}
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "suppress_override_warnings": false,
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "job_id": "dcb9a4c8-e455-4236-b8e5-8157b0395b3d"
+    },
+    "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-07-20T05:27:58.868572Z",
+    "finished_at": "2026-07-20T05:28:27.959391Z",
+    "environment_setup": {
+        "started_at": "2026-07-20T05:27:59.034430Z",
+        "finished_at": "2026-07-20T05:28:12.743457Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-07-20T05:28:12.743503Z",
+        "finished_at": "2026-07-20T05:28:12.743562Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-07-20T05:28:12.743610Z",
+        "finished_at": "2026-07-20T05:28:12.743650Z"
+    },
+    "verifier": {
+        "started_at": "2026-07-20T05:28:12.743801Z",
+        "finished_at": "2026-07-20T05:28:15.812404Z"
+    }
+}
